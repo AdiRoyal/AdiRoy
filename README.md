@@ -1,6 +1,6 @@
 <!--
   ─────────────────────────────────────────────────────────────
-  MKishoreDev · GitHub profile README
+  YOUR_GITHUB_USERNAME · GitHub profile README
   A late-night lo-fi coding workspace, rendered in markdown.
   All visuals live in ./assets and use one shared palette.
   ─────────────────────────────────────────────────────────────
@@ -10,21 +10,21 @@
 
 <!-- ══════════════════════════════════  HERO  ═════════════════════════════════ -->
 
-<img src="./assets/banner.svg" alt="Kishore M — student developer, building in the quiet hours" width="100%"/>
+<img src="./assets/banner.svg" alt="CS student developer — building in public" width="100%"/>
 
 <br/>
 
-[![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=17+y%2Fo+student+developer+%C2%B7+building+in+public;backend+engineer+%E2%9C%A8+open+source+contributor;crafting+web+apps%2C+APIs%2C+automation+%26+SDKs)](https://github.com/MKishoreDev)
+[![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=18+y%2Fo+CS+student+%C2%B7+building+in+public;Java+%C2%B7+C+%C2%B7+SQL+%C2%B7+Python+%26+Web;exploring+AI+agents%2C+security+%26+cloud)](https://github.com/YOUR_GITHUB_USERNAME)
 
 <br/>
 
-<a href="https://mkishore.is-a.dev"><img src="https://img.shields.io/badge/-mkishore.is--a.dev-0a0612?style=flat-square&logo=firefoxbrowser&logoColor=A78BFA&labelColor=1a0f2e"/></a>
+<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/-your--portfolio.com-0a0612?style=flat-square&logo=firefoxbrowser&logoColor=A78BFA&labelColor=1a0f2e"/></a>
 &nbsp;
-<img src="https://img.shields.io/badge/Joined-2021-432874?style=flat-square&logo=github&logoColor=E8D5B7&labelColor=1a0f2e"/>
+<img src="https://img.shields.io/badge/Focus-CS_Undergrad-432874?style=flat-square&logo=github&logoColor=E8D5B7&labelColor=1a0f2e"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/MKishoreDev?style=flat-square&color=432874&labelColor=1a0f2e&logo=github&logoColor=A78BFA&label=followers"/>
+<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&color=432874&labelColor=1a0f2e&logo=github&logoColor=A78BFA&label=followers"/>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=MKishoreDev&style=flat-square&color=432874&labelColor=1a0f2e&label=visitors"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=432874&labelColor=1a0f2e&label=visitors"/>
 
 </div>
 
@@ -34,24 +34,22 @@
 
 ## &nbsp;About
 
-> A student developer from **Tirunelveli, Tamil Nadu**, building software in the small hours between school and sleep.
+> An undergraduate **Computer Science** student from **Andhra Pradesh, India**, learning by building and digging into how systems work under the hood.
 
-Started with **Telegram bots** during the **2021 lockdown** — built one that eventually scaled to **10,000+ groups**.
+Most of my technical foundation comes from hands-on **self-study** — breaking down algorithms, object-oriented design, database internals, and computer architecture in public repositories.
 
-Went deep into backend development in **2024**, and now building **web apps, APIs, automation tools, SDKs, and open-source projects** while balancing **Class 12**.
-
-Most of my work lives in public repositories — from developer tools and backend systems to experiments, automation, and open-source software.
+Currently focused on **Java, C, SQL Server, and data analysis**, while exploring **AI agents, cybersecurity tooling, and AWS cloud** through hackathons and practical demos.
 
 <table>
   <tr>
-    <td>📍</td><td><b>Tirunelveli</b>, Tamil Nadu, India</td>
+    <td>📍</td><td><b>Andhra Pradesh</b>, India</td>
     <td>&nbsp;&nbsp;&nbsp;</td>
-    <td>🎓</td><td><b>Class 12</b> · Computer Science</td>
+    <td>🎓</td><td><b>B.Tech</b> · Computer Science</td>
   </tr>
   <tr>
-    <td>💻</td><td>Building <b>in public</b></td>
+    <td>💻</td><td>Building <b>&amp; learning in public</b></td>
     <td></td>
-    <td>☕</td><td>Fueled by <b>curiosity &amp; caffeine</b></td>
+    <td>☁️</td><td><b>AWS Builder</b> Student Rewards</td>
   </tr>
 </table>
 
@@ -63,21 +61,20 @@ Most of my work lives in public repositories — from developer tools and backen
 
 <div align="center">
 
-<img src="./assets/journey.svg" alt="Journey timeline: 2021 through 2026" width="100%"/>
+<img src="./assets/journey.svg" alt="Journey timeline" width="100%"/>
 
 </div>
 
 <details>
 <summary><sub>&nbsp;view as table</sub></summary>
 
-| year | milestone |
+| period | milestone |
 |:---:|:---|
-| **2021** | Started exploring Telegram bots during lockdown |
-| **2021 – 2023** | Built **SerenaRobot** → scaled to **10,000+ groups** |
-| **2023 – 2024** | Deep dive into Python, databases &amp; software engineering |
-| **2024** | Shifted focus toward backend architecture &amp; APIs |
-| **2025** | Chose Computer Science stream after 10th boards |
-| **2026 →** | Building full-stack products, SDKs &amp; OSS in public |
+| **Foundations** | Explored IoT protocols (6LoWPAN, RPL, RFID), Data Warehousing &amp; Data Mining |
+| **Core CS** | Deep dive into **DSA (C)**, **COA**, **Probability &amp; Stats**, and **Java OOP** |
+| **Oct 2026** | Completed **Deloitte Forage** virtual simulation (Excel conditional analytics) |
+| **Nov 2026** | Joined **AWS Builder Student Rewards** &amp; tackled advanced **T-SQL** projects |
+| **Dec 2026 →** | Building **AI agent** &amp; **security** projects for hackathons (HackwithHyderabad 4.0) |
 
 </details>
 
@@ -92,49 +89,40 @@ Most of my work lives in public repositories — from developer tools and backen
 
 **Languages**
 
+![Java](https://img.shields.io/badge/Java-0a0612?style=flat-square&logo=openjdk&logoColor=A78BFA)
+![C](https://img.shields.io/badge/C-0a0612?style=flat-square&logo=c&logoColor=A78BFA)
 ![Python](https://img.shields.io/badge/Python-0a0612?style=flat-square&logo=python&logoColor=A78BFA)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0a0612?style=flat-square&logo=javascript&logoColor=A78BFA)
 ![HTML5](https://img.shields.io/badge/HTML5-0a0612?style=flat-square&logo=html5&logoColor=A78BFA)
 ![CSS3](https://img.shields.io/badge/CSS3-0a0612?style=flat-square&logo=css3&logoColor=A78BFA)
 
-**Backend & APIs**
+**Databases & Analytics**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1a0f2e?style=flat-square&logo=fastapi&logoColor=A78BFA)
-![Flask](https://img.shields.io/badge/Flask-1a0f2e?style=flat-square&logo=flask&logoColor=A78BFA)
-![Streamlit](https://img.shields.io/badge/Streamlit-1a0f2e?style=flat-square&logo=streamlit&logoColor=A78BFA)
-![Pyrogram](https://img.shields.io/badge/Pyrogram-1a0f2e?style=flat-square&logo=telegram&logoColor=A78BFA)
-![Telethon](https://img.shields.io/badge/Telethon-1a0f2e?style=flat-square&logo=telegram&logoColor=A78BFA)
-![REST APIs](https://img.shields.io/badge/REST_APIs-1a0f2e?style=flat-square&logo=postman&logoColor=A78BFA)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2d1b4e?style=flat-square&logo=microsoftsqlserver&logoColor=A78BFA)
+![T-SQL](https://img.shields.io/badge/T--SQL-2d1b4e?style=flat-square&logo=postgresql&logoColor=A78BFA)
+![Excel](https://img.shields.io/badge/Excel-2d1b4e?style=flat-square&logo=microsoftexcel&logoColor=A78BFA)
 
-**Databases**
+**Core CS**
 
-![PostgreSQL](https://img.shields.io/badge/Postgres-2d1b4e?style=flat-square&logo=postgresql&logoColor=A78BFA)
-![MongoDB](https://img.shields.io/badge/MongoDB-2d1b4e?style=flat-square&logo=mongodb&logoColor=A78BFA)
-![MySQL](https://img.shields.io/badge/MySQL-2d1b4e?style=flat-square&logo=mysql&logoColor=A78BFA)
-![Neon](https://img.shields.io/badge/Neon-2d1b4e?style=flat-square&logo=neon&logoColor=A78BFA)
+![DSA](https://img.shields.io/badge/DSA-1a0f2e?style=flat-square&logo=leetcode&logoColor=A78BFA)
+![OOP](https://img.shields.io/badge/OOP-1a0f2e?style=flat-square&logo=openjdk&logoColor=A78BFA)
+![COA](https://img.shields.io/badge/COA-1a0f2e?style=flat-square&logo=cpu&logoColor=A78BFA)
 
 </td><td valign="top" width="50%">
 
-**AI & Integrations**
+**Cloud, AI & Tools**
 
-![Groq](https://img.shields.io/badge/Groq-432874?style=flat-square&logo=groq&logoColor=E8D5B7)
-![Telegram](https://img.shields.io/badge/Telegram_Bot_API-432874?style=flat-square&logo=telegram&logoColor=E8D5B7)
-
-**Tools & Deployment**
-
+![AWS](https://img.shields.io/badge/AWS-432874?style=flat-square&logo=amazonaws&logoColor=E8D5B7)
 ![Git](https://img.shields.io/badge/Git-0a0612?style=flat-square&logo=git&logoColor=A78BFA)
-![Linux](https://img.shields.io/badge/Linux-0a0612?style=flat-square&logo=linux&logoColor=A78BFA)
-![Vercel](https://img.shields.io/badge/Vercel-0a0612?style=flat-square&logo=vercel&logoColor=A78BFA)
-![PyPI](https://img.shields.io/badge/PyPI-0a0612?style=flat-square&logo=pypi&logoColor=A78BFA)
-![Actions](https://img.shields.io/badge/GH_Actions-0a0612?style=flat-square&logo=githubactions&logoColor=A78BFA)
+![GitHub](https://img.shields.io/badge/GitHub-0a0612?style=flat-square&logo=github&logoColor=A78BFA)
 ![VS Code](https://img.shields.io/badge/VS_Code-0a0612?style=flat-square&logo=visualstudiocode&logoColor=A78BFA)
 
 **Currently learning**
 
-- **DSA** → strengthening fundamentals through problem solving
-- **Aptitude & Reasoning** → quantitative analysis &amp; logical problem-solving
-- **System Design** → scalable backend architecture
-- **Open Source at Scale** → contribution workflows &amp; maintenance
+- **DSA** → graphs, heaps, sorting &amp; problem solving (O grade in coursework)
+- **System &amp; Security Engineering** → AI-assisted threat triage &amp; contextual memory
+- **SQL &amp; Data** → joins, CTEs, subqueries &amp; window functions
+- **Cloud Fundamentals** → building through AWS Builder Student Rewards
 
 </td></tr>
 </table>
@@ -143,31 +131,31 @@ Most of my work lives in public repositories — from developer tools and backen
 
 <!-- ══════════════════════════════════  RECENT WRITING  ═══════════════════════════════ -->
 
-## &nbsp;Recent Writing
+## &nbsp;Featured Projects
 
 <!-- BLOGS:START -->
 <table width="100%" style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
     <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://mkishore.is-a.dev/blog/my-portfolio-is-ai-slop">
-        <img src="./assets/blog-1.svg" alt="My Portfolio Is AI Slop. And I Like Purple Anyway." width="100%"/>
+      <a href="https://github.com/YOUR_GITHUB_USERNAME">
+        <img src="./assets/blog-1.svg" alt="Project 1" width="100%"/>
       </a>
     </td>
     <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://mkishore.is-a.dev/blog/i-sent-an-email-to-someone-who-doesnt-exist">
-        <img src="./assets/blog-2.svg" alt="I Sent an Email to Someone Who Doesn’t Exist" width="100%"/>
+      <a href="https://github.com/YOUR_GITHUB_USERNAME">
+        <img src="./assets/blog-2.svg" alt="Project 2" width="100%"/>
       </a>
     </td>
     <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://mkishore.is-a.dev/blog/nobody-knows-where-im-going">
-        <img src="./assets/blog-3.svg" alt="Nobody Knows Where I’m Going" width="100%"/>
+      <a href="https://github.com/YOUR_GITHUB_USERNAME">
+        <img src="./assets/blog-3.svg" alt="Project 3" width="100%"/>
       </a>
     </td>
   </tr>
 </table>
 
 <div align="center" style="margin-top: 16px;">
-  <sub><i>Looking for more? Click <b><a href="https://mkishore.is-a.dev/blogs/">here</a></b> to view all blogs at <b><a href="https://mkishore.is-a.dev/blogs/">mkishore.is-a.dev/blogs</a></b>.</i></sub>
+  <sub><i>Explore all repositories on <b><a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">GitHub</a></b>.</i></sub>
 </div>
 <!-- BLOGS:END -->
 
@@ -195,23 +183,23 @@ Most of my work lives in public repositories — from developer tools and backen
 
 <!-- GitHub Stats Row -->
 <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;">
-  <img height="200" src="https://github-stats-extended.vercel.app/api?username=MKishoreDev&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a0612&title_color=E8D5B7&text_color=C9B8D9&icon_color=A78BFA&hide=contribs,prs" alt="GitHub Stats"/>
-  <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MKishoreDev&layout=compact&hide_border=true&langs_count=8&bg_color=0a0612&title_color=E8D5B7&text_color=C9B8D9&icon_color=A78BFA" alt="Top Languages"/>
+  <img height="200" src="https://github-stats-extended.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a0612&title_color=E8D5B7&text_color=C9B8D9&icon_color=A78BFA&hide=contribs,prs" alt="GitHub Stats"/>
+  <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&langs_count=8&bg_color=0a0612&title_color=E8D5B7&text_color=C9B8D9&icon_color=A78BFA" alt="Top Languages"/>
 </div>
 
 <!-- Streak Stats -->
 <div style="margin-bottom: 20px;">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=MKishoreDev&hide_border=true&background=0a0612&stroke=432874&ring=A78BFA&fire=E8D5B7&currStreakLabel=E8D5B7&sideNums=C9B8D9&currStreakNum=E8D5B7" alt="GitHub Streak Stats"/>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0a0612&stroke=432874&ring=A78BFA&fire=E8D5B7&currStreakLabel=E8D5B7&sideNums=C9B8D9&currStreakNum=E8D5B7" alt="GitHub Streak Stats"/>
 </div>
 
 <!-- Trophy Stats -->
 <div style="margin-bottom: 20px;">
-  <img width="100%" src="https://github-profile-trophy-unserori.vercel.app/?username=MKishoreDev&theme=darkhub&no-frame=true&column=8&margin-w=8&margin-h=8&title=Commits,PullRequest,Repositories,Stars,Followers,Issues,Experience,Joined2020" alt="GitHub Trophy Stats"/>
+  <img width="100%" src="https://github-profile-trophy-unserori.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&column=8&margin-w=8&margin-h=8&title=Commits,PullRequest,Repositories,Stars,Followers,Issues,Experience,Joined2020" alt="GitHub Trophy Stats"/>
 </div>
 
 <!-- Snake Contribution Graph -->
 <div style="margin-bottom: 20px;">
-  <img width="100%" src="https://raw.githubusercontent.com/MKishoreDev/MKishoreDev/output/github-contribution-grid-snake-dark.svg" alt="snake eating contributions"/>
+  <img width="100%" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="snake eating contributions"/>
 </div>
 
 </div>
@@ -220,18 +208,11 @@ Most of my work lives in public repositories — from developer tools and backen
 
 <!-- ══════════════════════════════════  QUOTE  ═════════════════════════════════ -->
 
-<!--
-  Live quote card — served by api/quote.js on your Vercel project.
-  Replace the URL with your own deployment (e.g. https://mkishore.is-a.dev/api/quote.svg).
-  The static fallback (./assets/quote.svg) is kept so the README still looks
-  good if the endpoint is ever offline.
--->
-<a href="https://mkishore.is-a.dev">
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
   <img src="./assets/quote.svg" width="100%" alt="a fresh developer quote, fetched live"/>
 </a>
 
 <img src="./assets/divider.svg" width="100%"/>
-
 
 <!-- ══════════════════════════════════  ELSEWHERE  ═════════════════════════════════ -->
 
@@ -241,46 +222,36 @@ Most of my work lives in public repositories — from developer tools and backen
 
 <table>
 <tr>
-<td align="center" width="20%">
-<a href="https://mkishore.is-a.dev">
-<img src="https://api.iconify.design/lucide/globe.svg?color=%23a78bfa" width="32" height="32"/><br/>
-<b>website</b><br/>
-<sub>mkishore.is-a.dev</sub>
-</a>
-</td>
-<td align="center" width="20%">
-<a href="https://linkedin.com/in/mkishore-dev">
-<img src="https://api.iconify.design/lucide/linkedin.svg?color=%23a78bfa" width="32" height="32"/><br/>
-<b>linkedin</b><br/>
-<sub>mkishore-dev</sub>
-</a>
-</td>
-<td align="center" width="20%">
-<a href="https://github.com/MKishoreDev">
+<td align="center" width="25%">
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
 <img src="https://api.iconify.design/lucide/github.svg?color=%23a78bfa" width="32" height="32"/><br/>
 <b>github</b><br/>
-<sub>@MKishoreDev</sub>
+<sub>@YOUR_GITHUB_USERNAME</sub>
 </a>
 </td>
-<td align="center" width="20%">
-<a href="mailto:kishoredxd@gmail.com">
+<td align="center" width="25%">
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://api.iconify.design/lucide/linkedin.svg?color=%23a78bfa" width="32" height="32"/><br/>
+<b>linkedin</b><br/>
+<sub>YOUR_LINKEDIN</sub>
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://builder.aws.com/">
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%23a78bfa" width="32" height="32"/><br/>
+<b>aws builder</b><br/>
+<sub>@adiroy888</sub>
+</a>
+</td>
+<td align="center" width="25%">
+<a href="mailto:YOUR_EMAIL">
 <img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="32" height="32"/><br/>
 <b>email</b><br/>
-<sub>kishoredxd@gmail.com</sub>
-</a>
-</td>
-<td align="center" width="20%">
-<a href="https://t.me/KishoreDxD">
-<img src="https://api.iconify.design/lucide/send.svg?color=%23a78bfa" width="32" height="32"/><br/>
-<b>telegram</b><br/>
-<sub>@KishoreDxD</sub>
+<sub>YOUR_EMAIL</sub>
 </a>
 </td>
 </tr>
 </table>
-
-<br/>
-<sub><i>looking for other social links (instagram, discord, x, etc.)? find them all on my <b><a href="https://mkishore.is-a.dev">portfolio website</a></b>.</i></sub>
 
 </div>
 
