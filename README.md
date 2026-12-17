@@ -1,8 +1,7 @@
 <!--
   ─────────────────────────────────────────────────────────────
   YOUR_GITHUB_USERNAME · GitHub profile README
-  A late-night lo-fi coding workspace, rendered in markdown.
-  All visuals live in ./assets and use one shared palette.
+  Clean, zero-local-assets edition.
   ─────────────────────────────────────────────────────────────
 -->
 
@@ -10,9 +9,7 @@
 
 <!-- ══════════════════════════════════  HERO  ═════════════════════════════════ -->
 
-<img src="./assets/banner.svg" alt="CS student developer — building in public" width="100%"/>
-
-<br/>
+# CS Student Developer
 
 [![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=18+y%2Fo+CS+student+%C2%B7+building+in+public;Java+%C2%B7+C+%C2%B7+SQL+%C2%B7+Python+%26+Web;exploring+AI+agents%2C+security+%26+cloud)](https://github.com/YOUR_GITHUB_USERNAME)
 
@@ -28,7 +25,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+---
 
 <!-- ══════════════════════════════════  ABOUT  ══════════════════════════════════ -->
 
@@ -53,20 +50,11 @@ Currently focused on **Java, C, SQL Server, and data analysis**, while exploring
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+---
 
 <!-- ══════════════════════════════════  JOURNEY  ══════════════════════════════════ -->
 
 ## &nbsp;Journey
-
-<div align="center">
-
-<img src="./assets/journey.svg" alt="Journey timeline" width="100%"/>
-
-</div>
-
-<details>
-<summary><sub>&nbsp;view as table</sub></summary>
 
 | period | milestone |
 |:---:|:---|
@@ -76,9 +64,7 @@ Currently focused on **Java, C, SQL Server, and data analysis**, while exploring
 | **Nov 2026** | Joined **AWS Builder Student Rewards** &amp; tackled advanced **T-SQL** projects |
 | **Dec 2026 →** | Building **AI agent** &amp; **security** projects for hackathons (HackwithHyderabad 4.0) |
 
-</details>
-
-<img src="./assets/divider.svg" width="100%"/>
+---
 
 <!-- ══════════════════════════════════  TECH STACK  ═════════════════════════════════ -->
 
@@ -127,53 +113,7 @@ Currently focused on **Java, C, SQL Server, and data analysis**, while exploring
 </td></tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
-
-<!-- ══════════════════════════════════  RECENT WRITING  ═══════════════════════════════ -->
-
-## &nbsp;Featured Projects
-
-<!-- BLOGS:START -->
-<table width="100%" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="./assets/blog-1.svg" alt="Project 1" width="100%"/>
-      </a>
-    </td>
-    <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="./assets/blog-2.svg" alt="Project 2" width="100%"/>
-      </a>
-    </td>
-    <td width="33.3%" align="center" style="border: none; padding: 0;">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="./assets/blog-3.svg" alt="Project 3" width="100%"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<div align="center" style="margin-top: 16px;">
-  <sub><i>Explore all repositories on <b><a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">GitHub</a></b>.</i></sub>
-</div>
-<!-- BLOGS:END -->
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<!-- ══════════════════════════════════  COMMITS  ═════════════════════════════════ -->
-
-## &nbsp;Recent Activity
-
-<a href="./commits.txt">
-  <img src="./assets/commits.svg" width="100%" alt="recent activity, updated hourly"/>
-</a>
-
-<div align="center" style="margin-top: 8px;">
-  <sub><i>click the card above to view raw commit history</i></sub>
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
+---
 
 <!-- ══════════════════════════════════  STATS  ═════════════════════════════════ -->
 
@@ -197,22 +137,9 @@ Currently focused on **Java, C, SQL Server, and data analysis**, while exploring
   <img width="100%" src="https://github-profile-trophy-unserori.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&column=8&margin-w=8&margin-h=8&title=Commits,PullRequest,Repositories,Stars,Followers,Issues,Experience,Joined2020" alt="GitHub Trophy Stats"/>
 </div>
 
-<!-- Snake Contribution Graph -->
-<div style="margin-bottom: 20px;">
-  <img width="100%" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="snake eating contributions"/>
 </div>
 
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<!-- ══════════════════════════════════  QUOTE  ═════════════════════════════════ -->
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="./assets/quote.svg" width="100%" alt="a fresh developer quote, fetched live"/>
-</a>
-
-<img src="./assets/divider.svg" width="100%"/>
+---
 
 <!-- ══════════════════════════════════  ELSEWHERE  ═════════════════════════════════ -->
 
@@ -254,7 +181,3 @@ Currently focused on **Java, C, SQL Server, and data analysis**, while exploring
 </table>
 
 </div>
-
-<br/>
-
-<img src="./assets/footer.svg" width="100%"/>
