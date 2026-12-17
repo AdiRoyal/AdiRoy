@@ -9,7 +9,7 @@
 
 <!-- ══════════════════════════════════  HERO  ═════════════════════════════════ -->
 
-# Aditya Royal
+<img src="./banner.png" alt="Aditya Royal" width="100%"/>
 
 [![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=CS+student+developer+%C2%B7+learning+%26+building+in+public;I+am+interested+in+Python%2C+SQL%2C+and+Data+Analytics.;And+exploring+new+technologies.)](https://github.com/AdiRoyal)
 
