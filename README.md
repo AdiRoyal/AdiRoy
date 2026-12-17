@@ -29,7 +29,7 @@
 
 ## &nbsp;About
 
-> An undergraduate **CSE Data Science** student Studying in **GITAM University Hyderabad**, learning by building and digging into how systems work under the hood.
+> An undergraduate **CSE Data Science** student studying at **GITAM University Hyderabad**, learning by building and digging into how systems work under the hood.
 
 Most of my technical foundation comes from hands-on **self-study** — breaking down algorithms, object-oriented design, database internals, and computer architecture in public repositories.
 
@@ -44,8 +44,8 @@ Currently focused on **Python, SQL, and Data Analytics**, while exploring **new 
 
 | period | milestone |
 |:---:|:---|
-| **Foundations** | Started B.Tech CS, learnt about **Computer Fundamentals** |
-| **Core CS** | Deep dive into **Python**, **DSA (C)**,**SQL**, **Probability &amp; Stats** and **Java** |
+| **Foundations** | Started B.Tech CS, learned about **Computer Fundamentals** |
+| **Core CS** | Deep dive into **Python**, **DSA (C)**, **SQL**, **Probability &amp; Stats** and **Java** |
 | **Nov 2025** | Built **Sarkari-Portal** &amp; exploring AI agents and new technologies |
 | **Oct 2026** | Completed **Deloitte Forage** virtual simulation (Excel conditional analytics) |
 | **Nov 2026** | Joined **iHUB IIT ROORKEE AI & DS Course By Intellipaat** &amp; tackled **T-SQL** Case Study Questions |
